@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pas touche ! – Mots invariables CE2</title>
+<style>
+:root{--ink:#20344a;--muted:#60748a;--paper:#fff;--bg:#f4f8fc;--line:#dce7f1;--blue:#2068aa;--blue-dark:#174b81;--green:#147453;--green-light:#e4f6ed;--orange:#9a531f;--orange-light:#fff0dd;--shadow:0 6px 24px #20344a0c;--r:20px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}button,input,select{outline-offset:4px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2279b8}header{background:#fff;border-bottom:1px solid var(--line);padding:17px max(24px,calc((100vw - 1200px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:12px}.brand-icon{background:#e2eefc;width:49px;height:49px;border-radius:14px;display:grid;place-items:center;font-size:27px}.brand h1{font-size:23px;margin:0;letter-spacing:-.7px;line-height:1.2}.brand p{margin:3px 0 0;color:var(--muted);font-size:13px;font-weight:650}.tag{background:#e6f4f0;border-radius:99px;color:#226c5b;padding:6px 13px;font-weight:750;font-size:13px;white-space:nowrap}main{max-width:1200px;margin:auto;padding:28px 24px 44px}.hero{padding:24px 30px;background:linear-gradient(112deg,#183c67,#256da9);border-radius:24px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.hero h2{margin:0;font-size:clamp(23px,3vw,34px);line-height:1.2;letter-spacing:-.6px}.hero p{margin:9px 0 0;color:#e3effb;font-size:16px}.hero-art{font-size:50px;flex-shrink:0;transform:rotate(-8deg);padding:10px}.section-title{font-size:20px;margin:0 0 16px;line-height:1.3}.setup-layout{display:grid;grid-template-columns: minmax(0,1.55fr) minmax(300px,.98fr);gap:22px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:22px}.themes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.theme{border:2px solid #e6edf3;border-radius:16px;background:#fff;padding:13px 10px 12px;text-align:left;min-height:110px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:var(--ink);transition:background .15s,border .15s}.theme:hover{background:#f5f9fe;border-color:#a9c5df}.theme.selected{border-color:var(--blue);background:#edf5fd;box-shadow:inset 0 0 0 1px var(--blue)}.theme .emoji{font-size:24px;line-height:1.2;background:color-mix(in srgb,var(--accent) 12%, white);border-radius:10px;padding:5px;margin-bottom:6px}.theme b{font-size:15px;line-height:1.25}.theme small{font-size:12px;color:var(--muted);margin-top:5px}.block{margin-bottom:20px}.label{display:block;font-weight:780;font-size:16px;margin-bottom:9px}.modes{display:grid;gap:8px}.mode{padding:12px 12px;display:grid;grid-template-columns:36px 1fr 19px;align-items:center;gap:10px;text-align:left;border:2px solid #e3ebf2;background:#fff;color:var(--ink);border-radius:14px}.mode:hover{background:#f6fafc}.mode.selected{border-color:var(--blue);background:#edf5fd}.mode span.icon{font-size:23px}.mode b{display:block;font-size:16px;line-height:1.3}.mode small{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:3px}.mode .dot{width:18px;height:18px;border:2px solid #b2c2d0;border-radius:50%}.mode.selected .dot{border:5px solid var(--blue);background:#fff}select{width:100%;border:1px solid #c9d9e8;border-radius:10px;background:#fff;padding:10px 12px;color:var(--ink)}.choice-row{display:flex;gap:8px;flex-wrap:wrap}.choice{flex:1;padding:9px 8px;border:2px solid #e3ebf2;border-radius:10px;color:var(--ink);background:#fff;font-weight:750}.choice.selected{border-color:var(--blue);background:#edf5fd;color:#174e83}.primary,.secondary,.quiet{border-radius:12px;padding:12px 18px;font-weight:780;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:47px}.primary{border:1px solid var(--blue);background:var(--blue);color:#fff}.primary:hover{background:var(--blue-dark)}.secondary{background:#fff;border:1px solid #bccfe1;color:#24527b}.secondary:hover,.quiet:hover{background:#edf5fd}.quiet{padding:9px 12px;border:1px solid transparent;background:transparent;color:#24527b}.full{width:100%}.hint-text{font-size:13px;color:var(--muted);margin:7px 0 0}.notice{font-size:13px;color:var(--orange);background:var(--orange-light);padding:9px 12px;border-radius:10px;margin:8px 0 0}.game-shell{max-width:850px;margin:auto}.game-top{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:15px}.theme-pill{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:99px;font-weight:750;display:inline-flex;gap:8px;align-items:center}.progress-info{display:flex;justify-content:space-between;font-size:14px;font-weight:750;color:#50697f;margin:6px 0}.progress-track{height:11px;background:#dfeaf3;border-radius:10px;overflow:hidden;margin-bottom:19px}.progress-fill{background:linear-gradient(90deg,#2c79b9,#4da8c7);height:100%;border-radius:10px;transition:width .25s}.game-card{padding:28px 34px 32px}.game-title{font-size:clamp(22px,3.8vw,30px);letter-spacing:-.6px;margin:0 0 5px;text-align:center;line-height:1.25}.game-sub{text-align:center;color:var(--muted);font-size:15px;margin:0 0 17px}.prompt-box{border:1px solid #d5e5f4;border-radius:19px;background:#f0f7ff;min-height:155px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;margin:15px 0 18px;gap:12px}.prompt-label{color:#4a6886;font-weight:700;font-size:14px}.word{font-size:clamp(25px,4.7vw,43px);font-weight:770;line-height:1.35;letter-spacing:.3px;overflow-wrap:anywhere;white-space:pre-wrap;color:#173b63}.word.masked{letter-spacing:2px}.prompt-clue{font-size:14px;color:#536d86;font-weight:650}.question-kind{margin:5px auto 0;color:#5e7486;font-size:14px;text-align:center}.answer-label{font-size:17px;font-weight:750;display:block;margin:10px 0 6px}.answer{width:100%;border:2px solid #adc5dd;min-height:57px;border-radius:13px;padding:11px 15px;font-size:24px;color:var(--ink);background:white;caret-color:#164f8f}.answer:focus{border-color:var(--blue);outline:3px solid #e3effc;outline-offset:0}.answer.correct{border-color:#239367;background:#f1fbf5}.answer.wrong{border-color:#d99448;background:#fffaf0}.keyboard{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:10px}.keyboard span{font-size:12px;font-weight:700;color:var(--muted);margin:0 3px 0 0}.key{min-width:36px;min-height:37px;background:#fff;border:1px solid #cbd9e6;border-radius:8px;color:#294a69;font-weight:700;font-size:18px;padding:3px 8px}.key:hover{background:#eaf3fb}.game-actions{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:20px;flex-wrap:wrap}.game-actions .primary{min-width:142px}.action-pair{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.feedback{border-radius:12px;padding:13px 14px;margin-top:16px;font-weight:700}.feedback:empty{display:none}.feedback.good{color:var(--green);background:var(--green-light)}.feedback.bad{color:#86511f;background:var(--orange-light)}.feedback .correction{display:block;margin:6px 0 2px;color:#6d3512;font-size:21px;font-weight:780;overflow-wrap:anywhere}.feedback .small{display:block;font-size:14px;font-weight:500}.results{text-align:center}.result-icon{font-size:56px}.result-title{font-size:30px;margin:0}.result-detail{color:var(--muted);margin:8px 0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat{padding:17px 7px;background:#f3f8fc;border:1px solid var(--line);border-radius:14px}.stat b{display:block;font-size:31px;line-height:1.2;color:#245b8b}.stat span{font-size:13px;color:#526b80;font-weight:700}.stat:first-child{background:#e8f7ef;border-color:#caeada}.stat:first-child b{color:#247650}.review-list{text-align:left;margin:20px 0;background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:16px}.review-list h3{margin:0 0 10px;font-size:17px}.review-list ul{margin:0;list-style:none;padding:0;display:grid;gap:7px}.review-list li{padding:8px 9px;border-radius:8px;background:#fff;border:1px solid #e3ebf2;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.review-list li span{color:var(--muted);font-size:13px}.result-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}footer{max-width:1200px;margin:auto;color:#6e8498;font-size:12px;padding:0 24px 20px;text-align:center}.hidden,[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.setup-layout{grid-template-columns:1fr}.themes-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){header{padding:12px 14px}.brand-icon{width:40px;height:40px;font-size:23px}.brand h1{font-size:19px}.brand p{font-size:11px}.tag{font-size:11px;padding:5px 8px}main{padding:17px 13px 35px}.hero{padding:20px;margin-bottom:18px}.hero-art{font-size:35px;padding:0}.hero p{font-size:14px}.panel{padding:15px}.themes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.theme{min-height:96px}.game-card{padding:18px 15px}.prompt-box{padding:15px 8px;min-height:140px}.game-top{gap:4px}.game-top .quiet{font-size:13px;padding:6px}.theme-pill{font-size:12px;padding:6px 10px}.answer{font-size:21px}.stats{gap:6px}.stat span{font-size:11px}.stat b{font-size:26px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.series-preview{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+#wordList{padding:10px 0 0}
+#wordList h3{margin:11px 0 7px;font-size:15px}
+.word-chips{display:flex;gap:7px;flex-wrap:wrap}
+.word-chips span{background:#edf5fd;border:1px solid #d5e5f4;color:#204d77;padding:5px 10px;border-radius:9px;font-weight:650;font-size:15px}
+.theme .emoji{display:grid;place-items:center;min-width:34px;height:34px;color:var(--accent);font-weight:850;font-size:19px}
+.theme{min-height:100px}
+.prompt-clue{font-size:clamp(16px,2.1vw,20px);color:#365575;font-weight:650}
+.question-kind:empty{display:none}
+@media(min-width:851px){.setup-layout{grid-template-columns:minmax(0,1.35fr) minmax(330px,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="brand-icon" aria-hidden="true">✏️</div><div><h1>Pas touche !</h1><p>Les mots invariables · CE2</p></div></div><div class="tag">CE2</div></header>
+<main>
+<section id="setup">
+ <div class="hero"><div><h2>Deviens champion des mots invariables !</h2><p>Choisis une série, puis entraîne-toi à écrire les mots sans faute.</p></div><div class="hero-art" aria-hidden="true">📚</div></div>
+ <div class="setup-layout">
+  <div class="panel"><h2 class="section-title">Choisis ta série</h2><div class="themes-grid" id="themes" role="group" aria-label="Série"></div><div class="series-preview"><button id="previewWords" class="secondary full" type="button" aria-expanded="false" aria-controls="wordList">Voir les mots de la série</button><div id="wordList" class="hidden"></div></div></div>
+  <div class="panel"><h2 class="section-title">Prépare ta séance</h2>
+   <div class="block"><div class="label" id="modeLabel">Niveau d’entraînement</div><div id="modes" class="modes" role="group" aria-labelledby="modeLabel"></div><p class="notice hidden" id="audioSetup"></p></div>
+   <div class="block"><div class="label" id="lengthLabel">Nombre de mots</div><div class="choice-row" id="lengths" role="group" aria-labelledby="lengthLabel"></div><p class="hint-text" id="available"></p></div>
+   <button id="start" type="button" class="primary full">Commencer →</button>
+  </div>
+ </div>
+</section>
+<section id="game" class="game-shell hidden">
+ <div class="game-top"><button class="quiet" id="home">← Choisir une série</button><div class="theme-pill" id="gameTheme"></div></div>
+ <div class="progress-info"><span id="counter"></span><span id="score"></span></div>
+ <div class="progress-track" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><div id="progressFill" class="progress-fill"></div></div>
+ <div class="panel game-card">
+  <h2 class="game-title" id="gameTitle"></h2><p class="game-sub" id="instruction"></p>
+  <div class="prompt-box">
+   <div class="prompt-label" id="promptLabel"></div>
+   <div class="word" id="displayWord"></div>
+   <button class="secondary hidden" id="hideWord">Je suis prêt(e) !</button>
+   <button class="secondary hidden" id="listen">🔊 Écouter le mot</button>
+   <div class="prompt-clue" id="promptClue"></div>
+  </div>
+  <p class="question-kind" id="categoryClue"></p>
+  <form id="answerForm" novalidate>
+   <label class="answer-label" for="answer">Écris le mot ou le groupe de mots en entier :</label>
+   <input id="answer" class="answer" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-describedby="instruction feedback" placeholder="Ta réponse ici…" />
+   <div class="keyboard" id="keyboard"><span>Lettres spéciales :</span></div>
+   <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+   <div class="game-actions"><div class="action-pair">
+    <button class="quiet" type="button" id="hint">💡 Un indice</button>
+    <button class="quiet" type="button" id="skip">Passer</button>
+   </div><button type="submit" class="primary" id="validate">Vérifier</button></div>
+  </form>
+ </div>
+</section>
+<section id="results" class="game-shell hidden">
+ <div class="panel results">
+  <div class="result-icon" aria-hidden="true">🏆</div><h2 class="result-title">Séance terminée !</h2><p class="result-detail" id="resultDetail"></p>
+  <div class="stats"><div class="stat"><b id="statFirst"></b><span>Justes du premier coup</span></div><div class="stat"><b id="statCorrected"></b><span>Avec indice ou corrigés</span></div><div class="stat"><b id="statSkipped"></b><span>Mots passés</span></div></div>
+  <div class="review-list hidden" id="reviewList"><h3>Mots à revoir</h3><ul id="reviewWords"></ul></div>
+  <div class="result-actions"><button class="primary hidden" id="review">Revoir ces mots</button><button class="secondary" id="again">Rejouer cette sélection</button><button class="quiet" id="backSetup">Changer de série</button></div>
+ </div>
+</section>
+</main>
+<footer>Listes de mots : « Pas touche ! », MHF – Mes mini-fichiers CE2, captures fournies (séries 1 à 7). Phrases et activités originales.</footer>
+<script>
+const THEMES=[
+ {id:'1',name:'Série 1',emoji:'1',color:'#397bab',words:[
+ ["chez","Je vais ___ ma grand-mère."],
+ ["assez","Il y a ___ de chaises pour tout le monde."],
+ ["beaucoup","J’aime ___ les histoires."],
+ ["tout à coup","___, la lumière s’est éteinte."],
+ ["trop","Tu as mis ___ de sel."],
+ ["puis","Je lis, ___ je dessine."],
+ ["depuis","Nous attendons ___ ce matin."],
+ ["déjà","J’ai ___ rangé mon cartable."],
+ ["là-bas","Regarde le grand arbre, ___ !"],
+ ["d’abord","Lave-toi ___ les mains."],
+ ["tard","Il est ___, allons dormir."],
+ ["quand","___ pars-tu à l’école ?"],
+ ["mais","Je veux sortir, ___ il pleut."],
+ ["jamais","Je n’ai ___ vu de baleine."]
+ ]},
+ {id:'2',name:'Série 2',emoji:'2',color:'#3e9275',words:[
+ ["dedans","Ouvre la boîte et regarde ___."],
+ ["dehors","Nous allons jouer ___."],
+ ["dessous","Soulève le tapis et regarde ___."],
+ ["dessus","Voici une table : pose ton cahier ___."],
+ ["sous","Le chat dort ___ le lit."],
+ ["vers","Marche ___ la porte."],
+ ["ailleurs","Cherchons ce ballon ___."],
+ ["alors","Il pleuvait, ___ nous sommes rentrés."],
+ ["longtemps","Il a attendu ___."],
+ ["moins","J’ai ___ de cartes que toi."],
+ ["sans","Je dessine ___ règle."],
+ ["toujours","Elle arrive ___ à l’heure."]
+ ]},
+ {id:'3',name:'Série 3',emoji:'3',color:'#b77e39',words:[
+ ["avant","Nous rangeons nos affaires ___ de partir."],
+ ["autant","J’ai ___ de billes que toi."],
+ ["devant","Le bus s’arrête ___ l’école."],
+ ["pendant","Il a lu ___ les vacances."],
+ ["souvent","Nous jouons ___ au ballon."],
+ ["vraiment","Ce gâteau est ___ délicieux !"],
+ ["tellement","Il fait ___ chaud que je transpire."],
+ ["seulement","Il reste ___ deux places."]
+ ]},
+ {id:'4',name:'Série 4',emoji:'4',color:'#8866b5',words:[
+ ["sur","Le livre est ___ le bureau."],
+ ["surtout","N’oublie ___ pas ton manteau."],
+ ["plus","Je voudrais ___ de peinture."],
+ ["plusieurs","J’ai lu ___ albums."],
+ ["autour","Les enfants sont assis ___ de la table."],
+ ["aujourd’hui","___, nous allons à la piscine."],
+ ["encore","Je voudrais ___ une histoire."],
+ ["enfin","Nous sommes ___ arrivés !"],
+ ["ensuite","Écris ton prénom, ___ commence ton exercice."]
+ ]},
+ {id:'5',name:'Série 5',emoji:'5',color:'#c26977',words:[
+ ["pour","Ce cadeau est ___ toi."],
+ ["pourquoi","___ ris-tu ?"],
+ ["pourtant","Il fait froid, ___ le soleil brille."],
+ ["demain","Je viendrai jouer ___."],
+ ["maintenant","C’est ___ ton tour."],
+ ["soudain","___, un bruit a retenti."],
+ ["combien","___ de crayons as-tu ?"],
+ ["comme","Il court ___ un lièvre."],
+ ["comment","___ vas-tu ?"],
+ ["autrefois","___, il n’y avait pas de voitures."],
+ ["parfois","Je lis ___ avant de dormir."],
+ ["quelquefois","___, nous préparons des crêpes."]
+ ]},
+ {id:'6',name:'Série 6',emoji:'6',color:'#2d8ca1',words:[
+ ["aussi","Mon frère veut ___ jouer."],
+ ["aussitôt","Il a entendu le bruit et a réagi ___."],
+ ["bien","Tu as ___ travaillé."],
+ ["bientôt","Les vacances arrivent ___."],
+ ["tôt","Je me lève ___ le matin."],
+ ["plutôt","Choisis ___ le crayon bleu."],
+ ["lorsque","___ le soleil se lève, les oiseaux chantent."],
+ ["presque","J’ai ___ terminé mon dessin."],
+ ["après","Nous jouerons ___ le repas."],
+ ["très","Le ciel est ___ bleu."],
+ ["près de","La boulangerie est ___ l’école."],
+ ["parce que","Je prends un parapluie ___ il pleut."],
+ ["dès que","Je te préviens ___ j’arrive."]
+ ]},
+ {id:'7',name:'Série 7',emoji:'7',color:'#718a3d',words:[
+ ["avec","Je dessine ___ des crayons de couleur."],
+ ["cela","___ me fait plaisir."],
+ ["debout","Les élèves sont ___."],
+ ["derrière","Le jardin est ___ la maison."],
+ ["hier","___, nous avons fait du vélo."],
+ ["ici","Viens t’asseoir ___."],
+ ["loin","L’île paraît ___."],
+ ["même","Nous avons le ___ cartable."],
+ ["mieux","Aujourd’hui, je lis ___."],
+ ["personne","Il n’y a ___ dans la classe."],
+ ["un peu de","Je voudrais ___ lait."],
+ ["peut-être","Il viendra ___ demain."]
+ ]}
+];
+const MODES=[
+ {id:'copy',icon:'✍️',name:'Recopier',desc:'Écris avec le modèle sous les yeux.'},
+ {id:'fill',icon:'🧩',name:'Compléter',desc:'Retrouve les lettres manquantes.'},
+ {id:'memory',icon:'🧠',name:'Mémoriser',desc:'Observe le mot, cache-le, puis écris-le.'},
+ {id:'dictation',icon:'🔊',name:'Dictée',desc:'Écoute le mot, puis écris-le sans modèle.'}
+];
+const ALL={id:'all',name:'Toutes les séries',emoji:'★',color:'#6c819d'};
+const $=id=>document.getElementById(id);
+const normalize=s=>s.normalize('NFC').trim().toLocaleLowerCase('fr').replace(/[’‘ʼ]/g,"'").replace(/[‐‑–—]/g,'-').replace(/\s+/g,' ');
+const same=(input,word)=>normalize(input)===normalize(word);
+function entries(theme){
+ return (theme.id==='all'?THEMES:[theme]).flatMap(t=>t.words.map(([word,context])=>({word,context,theme:t.name,themeId:t.id,emoji:t.emoji})));
+}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function makeMask(word){
+ const ch=Array.from(word),indices=[];
+ // Conserve espaces, apostrophes et traits d’union ; masque des lettres.
+ const first=0;
+ ch.forEach((c,i)=>{if(i>=first&&/\p{L}/u.test(c))indices.push(i);});
+ let candidates=indices.slice(1);
+ if(candidates.length===0)candidates=indices;
+ let n=Math.max(1,Math.floor(candidates.length*.38));
+ for(const i of shuffle(candidates).slice(0,n))ch[i]='_';
+ return ch.join('');
+}
+let theme=THEMES[0],mode='memory',lengthChoice='all',previewOpen=false;
+let queue=[],position=0,records=[],errors=0,aided=false,finished=false,skipped=false,shown=false,awaitingMemory=false,mask='',reviewSession=false;
+let storedSelection=null;
+const audioSupported=!!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+function show(id){for(const i of ['setup','game','results'])$(i).classList.toggle('hidden',i!==id);window.scrollTo(0,0);}
+function createBtn(el,cls,pressed){let btn=document.createElement('button');btn.type='button';btn.className=cls+(pressed?' selected':'');btn.setAttribute('aria-pressed',String(pressed));el.appendChild(btn);return btn;}
+function renderThemes(){
+ $('themes').replaceChildren();
+ for(const t of [...THEMES,ALL]){
+  let btn=createBtn($('themes'),'theme',theme.id===t.id);
+  btn.style.setProperty('--accent',t.color);
+  let e=document.createElement('span');e.className='emoji';e.setAttribute('aria-hidden','true');e.textContent=t.emoji;
+  let b=document.createElement('b');b.textContent=t.name;
+  let s=document.createElement('small');s.textContent=entries(t).length+' mots';
+  btn.append(e,b,s);
+  btn.addEventListener('click',()=>{theme=t;lengthChoice='all';previewOpen=false;renderThemes();renderPreview();renderLengths();});
+ }
+}
+function renderPreview(){
+ $('previewWords').textContent=previewOpen?'Masquer les mots':'Voir les mots de la série';
+ $('previewWords').setAttribute('aria-expanded',String(previewOpen));
+ $('wordList').classList.toggle('hidden',!previewOpen);
+ $('wordList').replaceChildren();
+ if(!previewOpen)return;
+ for(const t of theme.id==='all'?THEMES:[theme]){
+  const h=document.createElement('h3');h.textContent=t.name;
+  const list=document.createElement('div');list.className='word-chips';
+  for(const [word] of t.words){const chip=document.createElement('span');chip.textContent=word;list.append(chip);}
+  $('wordList').append(h,list);
+ }
+}
+function renderModes(){
+ $('modes').replaceChildren();
+ for(const [i,m] of MODES.entries()){
+  let btn=createBtn($('modes'),'mode',m.id===mode);btn.innerHTML='<span class="icon" aria-hidden="true">'+m.icon+'</span><span><b>'+ (i+1)+'. '+m.name+'</b><small>'+m.desc+'</small></span><span class="dot" aria-hidden="true"></span>';
+  btn.onclick=()=>{mode=m.id;renderModes();};
+ }
+ let notice=$('audioSetup');notice.classList.toggle('hidden',mode!=='dictation');
+ notice.textContent=audioSupported?'La voix dépend de celles disponibles dans ton navigateur. Pense à activer le son.':'La synthèse vocale n’est pas disponible ici. Une aide permet d’afficher le mot et de le mémoriser.';
+}
+function renderLengths(){
+ const n=entries(theme).length;$('lengths').replaceChildren();
+ if(lengthChoice!=='all'&&lengthChoice>n)lengthChoice='all';
+ for(let len of [5,10,20,'all']){
+  let btn=createBtn($('lengths'),'choice',lengthChoice===len);
+  btn.textContent=len==='all'?'Tous':len;btn.disabled=len!=='all'&&len>n;
+  btn.onclick=()=>{lengthChoice=len;renderLengths();};
+ }
+ $('available').textContent=n+' mots disponibles dans cette sélection.';
+ $('start').disabled=!n;
+}
+function stopSpeech(){if(audioSupported)try{speechSynthesis.cancel()}catch(e){}}
+function startSession(list=null){
+ const pool=list?Array.from(list):entries(theme);
+ queue=shuffle(pool).slice(0,list||lengthChoice==='all'?pool.length:lengthChoice);
+ if(!queue.length)return;
+ position=0;records=[];reviewSession=!!list;previewOpen=false;renderPreview();show('game');prepare();
+}
+function speak(){
+ const e=queue[position];if(!audioSupported){audioFailure();return;}
+ try{
+  stopSpeech(); const voices=speechSynthesis.getVoices();const french=voices.find(v=>v.lang.toLowerCase()==='fr-fr')||voices.find(v=>v.lang.toLowerCase().startsWith('fr'));
+  const utterance=e.word==='plus'?'plus, comme dans : '+e.context.replace('___',e.word):e.word;
+  const utt=new SpeechSynthesisUtterance(utterance);utt.lang='fr-FR';if(french)utt.voice=french;utt.rate=.83;
+  const current=position;utt.onerror=ev=>{if(position===current&&!finished&&ev.error!=='interrupted'&&ev.error!=='canceled')audioFailure();};
+  speechSynthesis.speak(utt);
+ }catch(e){audioFailure();}
+}
+function audioFailure(){
+ if(mode!=='dictation'||finished)return;
+ $('promptClue').textContent='Le son est indisponible. Utilise « Un indice » pour afficher le mot et le mémoriser. '+queue[position].context;
+}
+function setProgress(){
+ $('counter').textContent='Mot '+Math.min(position+1,queue.length)+' / '+queue.length;
+ $('score').textContent=records.filter(r=>r.status==='first').length+' juste(s) du premier coup';
+ const percent=Math.round(records.length/queue.length*100);
+ $('progressFill').style.width=percent+'%';$('progress').setAttribute('aria-valuenow',percent);
+}
+function prepare(){
+ stopSpeech();const e=queue[position];errors=0;aided=false;finished=false;skipped=false;shown=false;awaitingMemory=mode==='memory';mask=makeMask(e.word);storedSelection=null;
+ $('gameTheme').textContent=(reviewSession?'🔁 Révision · ':'')+theme.name;
+ const gameNames={copy:'Recopie le mot',fill:'Complète le mot',memory:'Mémorise le mot',dictation:'Écoute et écris'};
+ const instructions={copy:'Regarde bien le modèle. Recopie-le exactement.',fill:'Retrouve les lettres manquantes et écris tout le mot.',memory:'Prends le temps de bien observer. Cache le modèle quand tu es prêt(e).',dictation:'Écoute autant de fois que tu le souhaites, puis écris le mot entendu.'};
+ $('gameTitle').textContent=gameNames[mode];
+ $('instruction').textContent=instructions[mode];
+ $('categoryClue').textContent=theme.id==='all'?e.theme:'';
+ $('promptLabel').textContent=mode==='dictation'?'Mot à écouter':mode==='memory'?'Lis et observe':mode==='fill'?'Lettres manquantes':'Modèle';
+ $('displayWord').textContent=mode==='dictation'?'':mode==='fill'?mask:e.word;
+ $('displayWord').classList.toggle('masked',mode==='fill');
+ $('displayWord').classList.toggle('hidden',mode==='dictation');
+ $('hideWord').classList.toggle('hidden',!awaitingMemory);
+ $('listen').classList.toggle('hidden',mode!=='dictation');
+ $('listen').disabled=false;
+ $('promptClue').textContent=mode==='dictation'?e.context:'';
+ $('answer').value='';$('answer').className='answer';$('answer').disabled=awaitingMemory;$('answer').placeholder=awaitingMemory?'Cache d’abord le modèle…':'Ta réponse ici…';
+ $('feedback').className='feedback';$('feedback').replaceChildren();
+ $('validate').textContent='Vérifier';$('validate').disabled=awaitingMemory;
+ $('hint').classList.toggle('hidden',mode==='copy');$('hint').disabled=awaitingMemory;
+ $('skip').classList.remove('hidden');
+ setKeys(awaitingMemory);setProgress();
+ if(mode==='dictation'&&!audioSupported)audioFailure();
+ if(awaitingMemory)$('hideWord').focus();else if(mode==='dictation')$('listen').focus();else $('answer').focus();
+}
+function setKeys(disabled){for(const b of $('keyboard').querySelectorAll('button'))b.disabled=disabled;}
+function hideForMemory(){
+ awaitingMemory=false;$('displayWord').textContent='?';$('promptLabel').textContent='Mot caché';
+ $('hideWord').classList.add('hidden');$('answer').disabled=false;$('answer').placeholder='Ta réponse ici…';$('validate').disabled=false;$('hint').disabled=false;setKeys(false);
+ $('instruction').textContent='Écris le mot de mémoire, sans regarder le modèle.';$('answer').focus();
+}
+function showHint(){
+ if(finished||awaitingMemory)return;
+ aided=true;
+ if(mode==='dictation' || mode==='memory'){
+  shown=true;$('displayWord').classList.remove('hidden');$('displayWord').classList.remove('masked');
+  $('displayWord').textContent=queue[position].word;$('promptLabel').textContent='Observe le mot, puis cache-le';
+  $('hideWord').classList.remove('hidden');awaitingMemory=true;
+  $('answer').value='';$('answer').disabled=true;$('validate').disabled=true;$('hint').disabled=true;setKeys(true);$('hideWord').focus();
+ }else{
+  $('displayWord').textContent=queue[position].word;
+  $('displayWord').classList.remove('masked');$('promptLabel').textContent='Modèle de secours';$('answer').focus();
+ }
+}
+function feedback(type,message,word='',small=''){
+ const f=$('feedback');f.className='feedback '+type;f.replaceChildren(document.createTextNode(message));
+ if(word){let b=document.createElement('span');b.className='correction';b.textContent=word;f.append(b);}
+ if(small){let p=document.createElement('span');p.className='small';p.textContent=small;f.append(p);}
+}
+function finishQuestion(status){
+ finished=true;skipped=status==='skip';
+ records.push({...queue[position],status});
+ $('answer').disabled=true;setKeys(true);$('hint').classList.add('hidden');$('skip').classList.add('hidden');$('hideWord').classList.add('hidden');$('listen').disabled=true;
+ $('validate').disabled=false;$('validate').textContent=position===queue.length-1?'Voir mon bilan →':'Mot suivant →';setProgress();$('validate').focus();
+}
+function validate(){
+ if(finished){position++;if(position>=queue.length)finishSession();else prepare();return;}
+ if(awaitingMemory)return;
+ const e=queue[position],v=$('answer').value;
+ if(!v.trim()){feedback('bad','Écris une réponse avant de vérifier.');$('answer').focus();return;}
+ if(same(v,e.word)){
+  $('answer').className='answer correct';
+  feedback('good',errors||aided?'✓ Bien joué, tu as réussi !':'✓ Bravo ! C’est la bonne orthographe.');
+  finishQuestion(errors||aided?'corrected':'first');
+ }else{
+  errors++;$('answer').className='answer wrong';
+  feedback('bad','Pas encore ! Observe la bonne orthographe :',e.word,'Réécris le mot en entier pour t’entraîner.');
+  $('answer').value='';$('answer').focus();
+ }
+}
+function pass(){
+ if(finished)return;
+ const e=queue[position];$('answer').className='answer wrong';
+ feedback('bad','Voici l’orthographe à retenir :',e.word,'Tu pourras revoir ce mot à la fin de la séance.');
+ finishQuestion('skip');
+}
+function finishSession(){
+ stopSpeech();show('results');
+ let first=records.filter(x=>x.status==='first').length,corrected=records.filter(x=>x.status==='corrected').length,skips=records.filter(x=>x.status==='skip').length;
+ $('resultDetail').textContent=theme.name+' · '+MODES.find(m=>m.id===mode).name+' · '+queue.length+' mot'+(queue.length>1?'s':'')+' travaillé'+(queue.length>1?'s':'');
+ $('statFirst').textContent=first;$('statCorrected').textContent=corrected;$('statSkipped').textContent=skips;
+ const toReview=records.filter(x=>x.status!=='first');
+ $('reviewList').classList.toggle('hidden',!toReview.length);$('review').classList.toggle('hidden',!toReview.length);$('reviewWords').replaceChildren();
+ for(const e of toReview){let li=document.createElement('li'),w=document.createElement('b'),s=document.createElement('span');w.textContent=e.word;s.textContent=e.status==='skip'?'Passé':'Avec aide / corrigé';li.append(w,s);$('reviewWords').append(li);}
+ $('review').focus();if(!toReview.length)$('again').focus();
+}
+function returnHome(){stopSpeech();show('setup');}
+$('previewWords').onclick=()=>{previewOpen=!previewOpen;renderPreview();};
+$('start').onclick=()=>startSession();
+$('answerForm').onsubmit=e=>{e.preventDefault();validate();};
+$('hideWord').onclick=hideForMemory;
+$('listen').onclick=speak;
+$('hint').onclick=showHint;$('skip').onclick=pass;
+$('home').onclick=()=>{if(records.length||$('answer').value||errors){if(!window.confirm('Quitter la séance en cours ? Le bilan de cette série sera perdu.'))return;}returnHome();};
+$('again').onclick=()=>startSession();$('review').onclick=()=>startSession(records.filter(x=>x.status!=='first'));$('backSetup').onclick=returnHome;
+for(const c of ['à','é','è','ê','ô','ù','ç','’','-']){
+ const b=document.createElement('button');b.type='button';b.className='key';b.textContent=c;b.setAttribute('aria-label','Insérer '+c);
+ b.addEventListener('pointerdown',()=>{const a=$('answer');storedSelection={start:a.selectionStart,end:a.selectionEnd};});
+ b.onclick=()=>{const a=$('answer');if(a.disabled)return;let start=storedSelection?.start??a.selectionStart??a.value.length,end=storedSelection?.end??a.selectionEnd??start;a.setRangeText(c,start,end,'end');storedSelection=null;a.focus();};$('keyboard').append(b);
+}
+renderThemes();renderPreview();renderModes();renderLengths();
+</script>
+</body></html>
